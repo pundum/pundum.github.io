@@ -1,0 +1,1 @@
+var e=[{id:`claude`,name:`Claude Code`},{id:`codex`,name:`Codex`}],t=t=>e.find(e=>e.id===t);function n(e,t){return t?e.filter(e=>e.agent.id.startsWith(`cx-`)===(t===`codex`)):e}export{t as n,n as r,e as t};

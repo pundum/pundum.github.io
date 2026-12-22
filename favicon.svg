@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Glimo">
+  <rect width="64" height="64" rx="18" fill="#FFD43B"/>
+  <path d="M32 15 A19 20.8 0 0 1 51 35.8 A16.7 15 0 0 1 34.3 50.8 H29.7 A16.7 15 0 0 1 13 35.8 A19 20.8 0 0 1 32 15 Z" fill="#16171A"/>
+  <circle cx="25" cy="32" r="3.4" fill="#FFFFFF"/>
+  <circle cx="39" cy="32" r="3.4" fill="#FFFFFF"/>
+</svg>

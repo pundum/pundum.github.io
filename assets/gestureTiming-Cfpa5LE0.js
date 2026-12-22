@@ -1,0 +1,1 @@
+var e=new Set([`blocked`,`tired`]),t=new Set([`idle`,`thinking`,`working`,`done`]);function n(n,r){if(!n||n.agent.id!==r.agent.id)return null;if(n.state!==r.state)return e.has(n.state)&&t.has(r.state)?`relief`:null;let i=new Set(n.tools??[]);return(r.tools??[]).some(e=>!i.has(e))?`tool`:r.say&&r.say!==n.say?`talk`:null}var r=15e3;export{n,r as t};
