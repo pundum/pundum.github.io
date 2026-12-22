@@ -1,0 +1,1 @@
+var e=[`offered`,`downloading`,`installing`,`failed`];function t(t){let n=t;return n&&e.includes(n.step??``)&&typeof n.version==`string`?{step:n.step,version:n.version,progress:Number(n.progress)||0}:null}export{t};
